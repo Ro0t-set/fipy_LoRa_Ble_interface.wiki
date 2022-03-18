@@ -2,7 +2,7 @@
 ```python
 PyMeshInterface(message_cb)
 ```
-`message_cb` is a callback function called when a message receive by Lora mesh
+`message_cb` is a callback function that is called when a message is received by LoRa mesh
 
 example:
 ```python
