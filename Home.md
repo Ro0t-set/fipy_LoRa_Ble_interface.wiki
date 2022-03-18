@@ -1,7 +1,7 @@
 Welcome to the fipy_LoRa_Ble_interface wiki!
 
 
-## Molude
+## Interfaces
 
 * LoraMeshInterface
 * BleInterface
