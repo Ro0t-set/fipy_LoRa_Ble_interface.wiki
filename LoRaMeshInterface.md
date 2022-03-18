@@ -1,4 +1,4 @@
-## Class
+# Class
 ```python
 PyMeshInterface(message_cb)
 ```
@@ -25,7 +25,7 @@ mesh = PyMeshInterface(from_data)
 now, whenever a message arrives from the LoraMesh network the function from_data will be called
 
 
-## Method 
+# Method 
 ```python
 pythonsend_brodcast_message(text_message)
 ```
