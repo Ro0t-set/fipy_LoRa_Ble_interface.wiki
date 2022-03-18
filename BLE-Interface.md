@@ -1,8 +1,6 @@
 
 
-# Server BLE Interface
-
-## Class
+# Class
 ```python
 BleInterface(ble_name, message_cb)
 ```
@@ -16,7 +14,7 @@ ble = bleConnection.BleInterface("FiPy_Ble", lambda mess: print("message form bl
 now, whenever a message arrives from ble the function  will be called
 
 
-## Method
+# Method
 message by Fyi from client device :
 ```python
 BleInterface.write(text_message)
