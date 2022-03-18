@@ -4,7 +4,7 @@
 ```python
 BleInterface(ble_name, message_cb)
 ```
-`message_cb` is a callback function called when a message receive a notify
+`message_cb` is a callback function that is called when a message is  received
 
 example:
 ```python
