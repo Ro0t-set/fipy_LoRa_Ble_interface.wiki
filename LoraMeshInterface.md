@@ -26,4 +26,6 @@ now, whenever a message arrives from the LoraMesh network the function from_data
 
 
 ## Method 
-* ```pythonsend_brodcast_message("text_message")```
+```python
+pythonsend_brodcast_message(text_message)
+```
